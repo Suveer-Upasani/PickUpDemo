@@ -1,0 +1,124 @@
+{
+    "27412edf-ec16-47d5-81c3-8474e5054315": {
+        "registration": {
+            "name": "Suveer Kartik Upasani",
+            "contact_person": "Suveer K. Upasani",
+            "email": "suveerupasani@gmail.com",
+            "phone": "09423043271",
+            "address": "23/4,Swapnamandir Society,lane no 3",
+            "employee_count": "1-50",
+            "industry": "Automotive"
+        },
+        "model": {},
+        "requirements": {}
+    },
+    "d5894228-5103-479e-b376-2882067825af": {
+        "registration": {
+            "name": "Suveer Kartik Upasani",
+            "contact_person": "Suveer K. Upasani",
+            "email": "suveerupasani@gmail.com",
+            "phone": "09423043271",
+            "address": "23/4,Swapnamandir Society,lane no 3",
+            "employee_count": "1-50",
+            "industry": "Automotive"
+        },
+        "model": {
+            "type": "pretrained",
+            "pretrained_option": "electronics",
+            "parts_required": [
+                "Resistors",
+                "Capacitors",
+                "Diodes"
+            ],
+            "uploaded_images": []
+        },
+        "requirements": {
+            "workstations": 1,
+            "workspace_desc": "",
+            "lighting": "good",
+            "accuracy_target": 99,
+            "target_users": [
+                "Cognitive Challenges"
+            ],
+            "language": "English",
+            "start_date": "",
+            "budget": "25k-50k",
+            "business_id": "d5894228-5103-479e-b376-2882067825af"
+        }
+    },
+    "1005a021-85d8-4955-adcc-fa334127de5a": {
+        "registration": {
+            "name": "pickassist",
+            "contact_person": "Suveer K. Upasani",
+            "email": "suveerupasani@gmail.com",
+            "phone": "09423043271",
+            "address": "23/4,Swapnamandir Society,lane no 3",
+            "employee_count": "1-50",
+            "industry": "Electronics"
+        },
+        "model": {
+            "type": "pretrained",
+            "pretrained_option": "electronics",
+            "parts_required": [
+                "Diodes",
+                "Capacitors"
+            ],
+            "uploaded_images": []
+        },
+        "requirements": {}
+    },
+    "7fcf0f77-508d-4cd4-b6eb-62a5f701f1bd": {
+        "registration": {
+            "name": "MindForge",
+            "contact_person": "Suveer K. Upasani",
+            "email": "suveerupasani@gmail.com",
+            "phone": "09423043271",
+            "address": "23/4,Swapnamandir Society,lane no 3",
+            "employee_count": "1-50",
+            "industry": "Electronics"
+        },
+        "model": {
+            "type": "pretrained",
+            "pretrained_option": "electronics",
+            "parts_required": [
+                "Bolts",
+                "Washers",
+                "Nuts"
+            ],
+            "uploaded_images": []
+        },
+        "requirements": {}
+    },
+    "df353397-4b52-4e46-a19e-9517473d60ce": {
+        "registration": {
+            "name": "MindForge",
+            "contact_person": "Suveer K. Upasani",
+            "email": "suveerupasani@gmail.com",
+            "phone": "09423043271",
+            "address": "23/4,Swapnamandir Society,lane no 3",
+            "employee_count": "1-50",
+            "industry": "Automotive"
+        },
+        "model": {
+            "type": "pretrained",
+            "pretrained_option": "fasteners",
+            "parts_required": [
+                "Washers",
+                "Bolts",
+                "Nuts"
+            ],
+            "uploaded_images": []
+        },
+        "requirements": {
+            "workstations": 1,
+            "workspace_desc": "",
+            "lighting": "good",
+            "accuracy_target": 99,
+            "target_users": [],
+            "language": "English",
+            "start_date": "",
+            "budget": "25k-50k",
+            "business_id": "df353397-4b52-4e46-a19e-9517473d60ce"
+        }
+    }
+}
